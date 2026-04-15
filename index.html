@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aero V-GT | The Future of Speed</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <div class="logo">AERO</div>
+            <ul class="nav-links">
+                <li><a href="#hero">Overview</a></li>
+                <li><a href="#specs">Specs</a></li>
+                <li><a href="#configure">Configure</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <section id="hero" class="hero">
+        <div class="hero-content">
+            <h1>Electric. Unbound.</h1>
+            <p>Experience 0-60 mph in 1.9 seconds. The all-new Aero V-GT redefines the limits of electric performance.</p>
+            <a href="#configure" class="btn">Build Yours</a>
+        </div>
+    </section>
+
+    <section id="specs" class="features">
+        <h2>Engineering Marvels</h2>
+        <div class="feature-grid">
+            <div class="feature-card">
+                <h3>1,020 HP</h3>
+                <p>Peak power from our advanced Tri-Motor All-Wheel Drive system.</p>
+            </div>
+            <div class="feature-card">
+                <h3>400 Miles</h3>
+                <p>Estimated EPA range. Go further with our next-gen battery architecture.</p>
+            </div>
+            <div class="feature-card">
+                <h3>Autopilot 3.0</h3>
+                <p>Advanced sensor suite offering full self-driving capabilities on the highway.</p>
+            </div>
+            <div class="feature-card">
+                <h3>Carbon Chassis</h3>
+                <p>Aerospace-grade carbon fiber ensures maximum safety and minimal weight.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="configure" class="config-section">
+        <h2>Choose Your Finish</h2>
+        <p>Select a color to visualize your Aero V-GT.</p>
+        
+        <div class="car-display">
+            <img id="carImage" src="https://images.unsplash.com/photo-1617788138017-80ad40651399?q=80&w=800&auto=format&fit=crop" alt="Aero V-GT Car">
+        </div>
+
+        <div class="color-picker">
+            <button class="color-btn" style="background-color: #2c2c2c;" data-color="grey" title="Stealth Grey"></button>
+            <button class="color-btn" style="background-color: #c0392b;" data-color="red" title="Crimson Red"></button>
+            <button class="color-btn" style="background-color: #2980b9;" data-color="blue" title="Ocean Blue"></button>
+        </div>
+        
+        <button class="btn order-btn" onclick="alert('Proceeding to checkout with your configuration!')">Order Now - $129,000</button>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Aero Automotive Inc. All rights reserved.</p>
+        <div class="socials" style="margin-top: 1rem;">
+            <a href="#" style="color: #888; text-decoration: none; margin: 0 10px;">Twitter</a> | 
+            <a href="#" style="color: #888; text-decoration: none; margin: 0 10px;">Instagram</a> | 
+            <a href="#" style="color: #888; text-decoration: none; margin: 0 10px;">YouTube</a>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
